@@ -50,7 +50,7 @@ Munich, Germany (DACH, Eastern Europe, Russia, Israel)
 - Reduced team attrition to <5% via a career development framework adopted by 700+ SEs across EMEA
 - Transformed presales from a product-focused to a multi-solution SaaS model, improving customer success and adoption rates
 - Established Design Thinking as a pipeline-generation method in the VMware Sales organization
-- Delivered C-level trainings; VMware press spokesperson and keynote speaker at major industry events (audiences 500-1,000+)
+- Delivered C-level trainings; VMware press spokesperson and keynote speaker at major industry events (audiences up to 1,000+)
 - Built and led EMEA-wide Subject Matter Expert groups across key technologies
 - Independently responsible for planning and managing the regional personnel budget; owned career planning, promotions, and succession planning
 - Served as an executive officer ("Leitender Angestellter") as defined by German law
@@ -61,7 +61,7 @@ Greater Munich Metropolitan Area
 - Expanded the DACH SE team from 15 to 30+ members, keeping attrition below 5%
 - Delivered consistent annual growth >20%, meeting revenue targets every year
 - Transformed the team from product-focused to solution-oriented, improving client satisfaction and deal sizes and establishing true enterprise sales
-- Keynote speaker at major industry events, audiences up to 1,000 attendees; represented Citrix in press briefings and executive customer conversations
+- Keynote speaker at major industry events, audiences up to 1,000+ attendees; represented Citrix in press briefings and executive customer conversations
 - Built SE teams from scratch in new regions and for new solution areas
 - Went-to-market frameworks for security solutions around secure access, identity, SSO, and MDM
 - Defined and rolled out a standardized demo environment built around a fictitious company, used as the consistent platform across which the entire SE team ran all live customer demos, replacing ad hoc, inconsistent per-SE demo setups with one repeatable, maintained environment

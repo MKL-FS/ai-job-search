@@ -65,6 +65,27 @@ Scope is fully remote/international - no commute-distance filtering applies. Ver
 - The role is explicitly remote-friendly, or does not require relocation abroad (deal-breaker - see CLAUDE.md)
 - Frequent international travel requirements are flagged for discussion, not auto-rejected
 
+### LinkedIn CLI location sweep (required - do not search Germany only)
+
+The `linkedin-search` CLI's `--location` flag is required by the underlying LinkedIn
+search API, so "no city filter" from the paragraph above cannot mean passing nothing -
+it means not narrowing to a single city/country when the actual scope is EMEA-wide.
+Missing this caused a real gap: a VP-level Snowflake role based in London never
+surfaced because only `--location "Germany"` was ever queried (caught 2026-12-08).
+
+For each priority-category query, run the CLI search once per location in this list,
+not just once with `"Germany"`:
+- `"Germany"` (home base)
+- `"United Kingdom"` (major EMEA tech-hub market)
+- `"Netherlands"` (major EMEA tech-hub market)
+- `"Remote"` (catches roles LinkedIn tags remote with no single country)
+
+Add other EMEA hubs (e.g. `"France"`, `"Ireland"`, `"United Arab Emirates"`) if a run
+keeps turning up relevant companies headquartered there. Do **not** add locations
+outside EMEA (deal-breaker - see CLAUDE.md) - this list exists to widen inside EMEA,
+not to go global. Dedup against `job_scraper/seen_jobs.json` as usual; the same role
+reposted per-location is common and should collapse to one entry per unique URL.
+
 ## Date Filter
 
 Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".

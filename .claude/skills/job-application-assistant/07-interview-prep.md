@@ -84,7 +84,13 @@ Path A extracted these achievements from your documents but could not draft full
 > [PREPARE YOUR ANSWER - show ambition aligned with the role's growth path]
 
 ### "What's your biggest weakness?"
-> [PREPARE YOUR ANSWER - genuine weakness with concrete mitigation strategy]
+Two prepared, honest answers (from 02-behavioral-profile.md's Growth Areas, in Markus's own words). Pick whichever the role surfaces more directly; don't use both in one interview.
+
+**Option A - new-domain ramp-up speed** (use for Splunk/Cisco, Snowflake, ServiceNow, Netskope, and any other domain shift away from VMware/Citrix infrastructure):
+> "If I'm honest about a growth area, it's ramping into a new technology domain quickly. My background is infrastructure-heavy, VMware, Citrix, and moving toward more purely [cybersecurity-native / data-platform] companies, there's depth I don't have on day one. I say that directly rather than pretend otherwise. What I do have is a track record of closing that gap fast: I moved from Citrix's infrastructure stack into VMware's cloud and security portfolio without losing team performance or attrition. Concretely, I'd expect to spend the first 60 to 90 days doing structured deep-dives with the technical SE leads, product marketing, and competitive intelligence, the same way I ramped into Zero Trust and NSX at VMware, rather than leading from assumed expertise."
+
+**Option B - standardization vs. local autonomy** (use for roles with multi-region or WW/global reporting scope beyond EMEA, e.g. the Snowflake Global Partner SE role):
+> "I naturally lean toward standardizing playbooks across a region, it's how I scaled VMware's EMEA organisation consistently. The edge I've had to actively manage is building in enough local flexibility that country teams don't feel like they're just executing someone else's plan. In practice, I ask local leaders to co-author the local adaptation of a playbook rather than just hand them the EMEA template."
 
 ### "Why this company specifically?"
 > Customize per company. Must reference: specific projects, company values, market position, or team structure. Never give a generic answer.

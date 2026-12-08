@@ -27,7 +27,9 @@ Markus Klein's profile, synthesized from his LinkedIn "About" section and two em
 - Environments where Solution Consulting/Presales is treated as a strategic partner function to Sales, Product, and Customer Success - not a downstream service
 
 ## Growth Areas (frame positively in applications)
-- **No explicit growth areas or weaknesses appear in any source document.** These should be gathered directly from Markus in a follow-up conversation before use in interview prep (see "What's your biggest weakness?" in 07-interview-prep.md).
+*[Markus's own words, from CLAUDE.md's Candidate Profile section - this file previously said no growth areas were documented; synced here]*
+- **Balancing global consistency vs. regional autonomy:** "I lean toward standardizing playbooks, and I've learned to build in enough local flexibility that regional teams don't feel like they're executing someone else's plan." Most relevant when a role's scope spans beyond a single region he has directly run, or reports into a WW/global structure.
+- **New-domain ramp-up speed:** moving from infrastructure-heavy VMware/Citrix into more purely cybersecurity-native or data-platform companies, "getting fully fluent in a new security domain fast" is a legitimate, honest growth area. Most relevant for the current wave of applications (Splunk/Cisco, Snowflake, ServiceNow, Netskope), all of which are domain shifts from his VMware/Citrix base.
 
 ## Mapping to Job Posting Language
 

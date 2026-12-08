@@ -34,7 +34,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
   - Built EMEA Partner & Commercial Solution Engineering team from the ground up, 30+ Partner SEs across EMEA
   - Re-established the VMware by Broadcom channel in EMEA, delivering 200% of target in the first fiscal year post-acquisition
 - **Senior Director, Solutions Engineering Central Europe** (Sept 2014 - Oct/Nov 2023) - **VMware** (Munich, Germany)
-  - Grew direct organization from 60 to 110+ employees (20+ managers), plus dotted-line responsibility for 80 further specialists across EMEA (190+ total oversight); €1B+ annual revenue influence
+  - Grew direct organization from 60 to 110+ employees (10+ managers), plus dotted-line responsibility for specialist organisations of 90 hc across CEMEA (200+ total oversight); €1B+ annual revenue influence
   - Reduced attrition to <5% via career development framework adopted by 700+ SEs across EMEA
 - **Director, Systems Engineering Central Europe** (Apr 2000 - Aug 2014) - **Citrix Systems** (Greater Munich)
   - Expanded DACH SE team from 15 to 30+ members, attrition <5%, consistent annual revenue growth >20%

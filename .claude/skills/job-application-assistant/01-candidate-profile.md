@@ -45,7 +45,7 @@ Munich, Germany (EMEA Partner & Commercial Solutions Engineering)
 
 ### Senior Director, Solutions Engineering Central Europe - VMware (September 2014 - October/November 2023)
 Munich, Germany (DACH, Eastern Europe, Russia, Israel)
-- Grew the direct organization from an initial 60 to 110+ employees, including 20+ Solution Engineering Managers, plus dotted-line responsibility for 80 further specialists across EMEA (190+ total people under direct and dotted-line oversight)
+- Grew the direct organization from an initial 60 to 110+ employees, including 10+ Solution Engineering Managers, plus dotted-line responsibility for specialist organisations of 90 hc across CEMEA (200+ total people under direct and dotted-line oversight)
 - Drove continuous revenue growth >10% YoY across the region, supporting €1B+ (stated as "€1.000M+") in annual enterprise revenue influence
 - Reduced team attrition to <5% via a career development framework adopted by 700+ SEs across EMEA
 - Transformed presales from a product-focused to a multi-solution SaaS model, improving customer success and adoption rates
@@ -85,7 +85,7 @@ Frankfurt Rhine-Main Metropolitan Area
 - **Cross-Functional Leadership**: aligning Product, Sales, and Engineering
 - **Executive Stakeholder Engagement**: C-level trainings, board-level positioning, customer sponsorship relationships
 - **Second-Line Leadership & Coaching**: leading through trusted managers/leaders rather than direct ICs
-- **Organisational Scaling & Post-Acquisition Rebuild**: rebuilt EMEA org post-Broadcom acquisition; grew teams from 15 to 30+ and from 60 to 110+ direct (190+ including 80 dotted-line specialists)
+- **Organisational Scaling & Post-Acquisition Rebuild**: rebuilt EMEA org post-Broadcom acquisition; grew teams from 15 to 30+ and from 60 to 110+ direct (200+ including 90 dotted-line specialists across CEMEA)
 - **KPI Governance**: reporting structures and dashboards for leadership visibility
 
 ### Domain Expertise

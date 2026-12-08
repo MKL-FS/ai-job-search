@@ -64,6 +64,7 @@ Greater Munich Metropolitan Area
 - Keynote speaker at major industry events, audiences up to 1,000 attendees; represented Citrix in press briefings and executive customer conversations
 - Built SE teams from scratch in new regions and for new solution areas
 - Went-to-market frameworks for security solutions around secure access, identity, SSO, and MDM
+- Defined and rolled out a standardized demo environment built around a fictitious company, used as the consistent platform across which the entire SE team ran all live customer demos, replacing ad hoc, inconsistent per-SE demo setups with one repeatable, maintained environment
 - Technical and/or disciplinary responsibility for the Systems Engineering team (31 SEs across Germany, Austria, Poland, Russia, and Switzerland at peak); full involvement in recruiting from job profile creation through hiring decisions
 - Member of the Central European Management Team, jointly responsible for the regional business plan
 

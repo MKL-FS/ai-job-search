@@ -32,7 +32,7 @@ framework_version: 1.0.0
 ### Presales Leadership Advisor & Interim Executive (Self-employed) (July 2025 - Present)
 Freising, Germany
 - Advises technology companies on building and scaling high-performance Presales and Solution Consulting organisations
-- Engagements cover interim leadership, go-to-market strategy, presales team design, value-selling frameworks, and coaching of SE managers
+- Engagements cover interim leadership, go-to-market strategy, presales team blueprints, execution frameworks, and coaching of SE managers
 
 ### Regional Executive Leader, Solutions Engineering EMEA - VMware by Broadcom (November 2023 - June 30, 2025)
 Munich, Germany (EMEA Partner & Commercial Solutions Engineering)

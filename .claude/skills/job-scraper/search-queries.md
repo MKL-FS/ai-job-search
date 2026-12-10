@@ -86,6 +86,10 @@ outside EMEA (deal-breaker - see CLAUDE.md) - this list exists to widen inside E
 not to go global. Dedup against `job_scraper/seen_jobs.json` as usual; the same role
 reposted per-location is common and should collapse to one entry per unique URL.
 
+## Seniority Exclusion Filter
+
+Markus targets VP / Director / Head-of level presales leadership roles (second-line leadership and above - see CLAUDE.md Candidate Profile). **Exclude Team Lead-level roles entirely** - do not present them, even as "low match": titles containing "Team Lead", "Teamlead", "Teamleitung", "Teamleiter", or "Team Leader" (in English or German, with or without "(m/w/d)" suffixes) sit below his target seniority band and should be dropped at Step 3, not just scored low. Still record them in `seen_jobs.json` (status "skipped") so they are not re-fetched, but never list them in the Step 5 report.
+
 ## Date Filter
 
 Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".
